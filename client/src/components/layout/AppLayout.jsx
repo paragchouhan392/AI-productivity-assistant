@@ -36,7 +36,7 @@ export default function AppLayout() {
   return (
     <div className="min-h-screen md:flex">
       {/* Desktop sidebar */}
-      <aside className="hidden w-64 shrink-0 flex-col border-r border-white/10 bg-surface p-4 md:flex">
+      <aside className="fixed inset-y-0 left-0 hidden w-64 shrink-0 flex-col border-r border-white/10 bg-surface p-4 md:flex">
         <div className="px-3 pb-6 pt-2 text-lg font-semibold text-brand-300">
           AI Productivity
         </div>
@@ -65,7 +65,7 @@ export default function AppLayout() {
         </div>
       </aside>
 
-      <div className="flex min-w-0 flex-1 flex-col">
+      <div className="flex min-w-0 flex-1 flex-col md:ml-64">
         {/* Mobile top bar */}
         <header className="flex items-center gap-2 border-b border-white/10 bg-surface p-2 md:hidden">
           <nav className="flex flex-1 gap-1 overflow-x-auto">
