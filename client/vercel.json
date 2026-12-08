@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://productivity-assistant-backend-k5ip.onrender.com/api/:path*"
+    }
+  ]
+}
